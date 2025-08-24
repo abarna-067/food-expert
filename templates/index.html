@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <title>🍽️ Food Expert</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+<body>
+    <div class="container">
+        <h1>🍽️ <span style="color: #ff5722;">Food Expert</span></h1>
+        <p>Enter your available ingredients:</p>
+        <div id="ingredient-list"></div>
+        <button onclick="addIngredientRow()" class="add-btn">➕ Add Ingredient</button>
+        <div class="buttons">
+            <button onclick="getRecommendations()">Get Recipes</button>
+            <button onclick="clearAll()" class="clear-btn">Clear</button>
+        </div>
+        <div class="results" id="results"></div>
+        <div id="recipe-details" class="details"></div>
+    </div>
+
+    <script src="{{ url_for('static', filename='script.js') }}"></script>
+</body>
+</html>
